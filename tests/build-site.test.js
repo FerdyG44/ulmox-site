@@ -95,7 +95,7 @@ test("production build injects GA4 once into every HTML page", (t) => {
   assert.match(config, /G-TEST12345/);
 
   const home = fs.readFileSync(path.join(outputRoot, "index.html"), "utf8");
-  assert.match(home, /https:\/\/apps\.apple\.com\/se\/app\/ulmox\/id6765990174/);
+  assert.match(home, /https:\/\/apps\.apple\.com\/app\/ulmox\/id6765990174/);
   assert.match(home, /https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.ulmox\.app/);
 });
 

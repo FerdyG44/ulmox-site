@@ -432,7 +432,7 @@ test("locales whose script tracking damages get the tracking reset", () => {
 test("every landing route reaches both stores, twice, and nowhere else", () => {
   for (const { route, root } of ROUTES) {
     const html = read(route);
-    const appStore = (html.match(/https:\/\/apps\.apple\.com\/se\/app\/ulmox\/id6765990174/g) || []);
+    const appStore = (html.match(/https:\/\/apps\.apple\.com\/app\/ulmox\/id6765990174/g) || []);
     const play = (html.match(/https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.ulmox\.app/g) || []);
 
     // Two of each: the hero and the download call to action.
@@ -627,5 +627,13 @@ test("the skip link is clipped, never pushed off the side of the page", () => {
   };
   for (const file of walk(ROOT)) {
     assert.doesNotMatch(read(file), /-9999px/, `${file} still pushes the skip link off-screen`);
+  }
+});
+
+test("App Store links are region- and language-neutral (no /se/, no ?l=)", () => {
+  for (const { route } of ROUTES) {
+    const html = read(route);
+    assert.ok(!/apps\.apple\.com\/[a-z]{2}\//.test(html), `${route}: App Store link pinned to a country storefront`);
+    assert.ok(!/apps\.apple\.com\/[^"']*[?&]l=/.test(html), `${route}: App Store link forces a language`);
   }
 });

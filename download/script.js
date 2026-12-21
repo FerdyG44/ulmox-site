@@ -2,7 +2,7 @@
   "use strict";
 
   const APP_STORE_URL =
-    "https://apps.apple.com/se/app/ulmox/id6765990174?l=en-GB";
+    "https://apps.apple.com/app/ulmox/id6765990174";
 
   const PLAY_STORE_URL =
     "https://play.google.com/store/apps/details?id=com.ulmox.app&pcampaignid=web_share";

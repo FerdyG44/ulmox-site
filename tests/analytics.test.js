@@ -91,7 +91,7 @@ test("App Store tracking sends platform and common download events", () => {
   analytics.initialize();
   analytics.trackStoreClick({
     platform: "ios",
-    linkUrl: "https://apps.apple.com/se/app/ulmox/id6765990174",
+    linkUrl: "https://apps.apple.com/app/ulmox/id6765990174",
     buttonLocation: "homepage_store_badges"
   });
 
@@ -124,7 +124,7 @@ test("outbound click tracking never prevents existing store navigation", () => {
   analytics.initialize();
   const link = {
     id: "",
-    href: "https://apps.apple.com/se/app/ulmox/id6765990174",
+    href: "https://apps.apple.com/app/ulmox/id6765990174",
     dataset: {},
     closest(selector) {
       return selector === ".store-badges" ? {} : null;
@@ -144,5 +144,5 @@ test("outbound click tracking never prevents existing store navigation", () => {
 
   assert.equal(tracked, true);
   assert.equal(prevented, false);
-  assert.equal(link.href, "https://apps.apple.com/se/app/ulmox/id6765990174");
+  assert.equal(link.href, "https://apps.apple.com/app/ulmox/id6765990174");
 });
