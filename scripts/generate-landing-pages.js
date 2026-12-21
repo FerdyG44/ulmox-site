@@ -62,8 +62,8 @@ const {
 const ROOT = path.resolve(__dirname, "..");
 
 const ORIGIN = "https://ulmoxapp.com";
-const APP_STORE_URL = "https://apps.apple.com/se/app/ulmox/id6765990174";
-const APP_STORE_URL_ROOT = `${APP_STORE_URL}?l=en-GB`;
+const APP_STORE_URL = "https://apps.apple.com/app/ulmox/id6765990174";
+const APP_STORE_URL_ROOT = APP_STORE_URL;
 const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.ulmox.app";
 
 const SHARE_IMAGE = "/assets/brand/ulmox-share.png";
@@ -992,7 +992,7 @@ const ROOT_SCRIPT = `  <script>
       const APP_STORE_WEB_URL =
         "${APP_STORE_URL_ROOT}";
       const APP_STORE_SCHEME_URL =
-        "itms-apps://apps.apple.com/se/app/ulmox/id6765990174";
+        "itms-apps://apps.apple.com/app/ulmox/id6765990174";
       const PLAY_STORE_URL =
         "${PLAY_STORE_URL}";
 
