@@ -637,3 +637,21 @@ test("App Store links are region- and language-neutral (no /se/, no ?l=)", () =>
     assert.ok(!/apps\.apple\.com\/[^"']*[?&]l=/.test(html), `${route}: App Store link forces a language`);
   }
 });
+
+test("every landing route says it is free twice and describes every screen", () => {
+  for (const { route } of ROUTES) {
+    const html = read(route);
+    const notes = html.match(/<p class="free-note">[^<]+<\/p>/g) || [];
+    assert.equal(notes.length, 2, `${route}: free note should appear under the hero badges and in the closing CTA`);
+    for (const img of html.matchAll(/<img class="phone[^"]*"[^>]*>/g)) {
+      assert.match(img[0], /\balt="[^"]{12,}"/, `${route}: screen without a description: ${img[0].slice(0, 120)}`);
+    }
+  }
+  for (const [key, content] of Object.entries(LANDING)) {
+    assert.ok(content.metaTitle.length <= 65, `${key}: title too long (${content.metaTitle.length})`);
+    assert.ok(content.metaDescription.length <= 160, `${key}: description too long (${content.metaDescription.length})`);
+    // The note must stay true when paid features ship: it promises a free
+    // download and no ads, never "nothing to buy".
+    assert.doesNotMatch(content.freeNote, /purchase|subscription|nothing to buy/i, key);
+  }
+});
