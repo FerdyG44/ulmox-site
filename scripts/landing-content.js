@@ -54,12 +54,25 @@
 const LANDING = Object.freeze({
   en: Object.freeze({
     heroBadge: "Real moments. Real people.",
-    lead: "Share a moment.",
-    accent: "Discover a world.",
+    lead:
+      "Exchange real video moments",
+    accent:
+      "with one stranger at a time.",
     subtitle:
-      "Share one real moment and receive real moments from people living somewhere else entirely.",
+      "No swiping. No followers. Record one real moment from your day and receive one from a real person somewhere else in the world, then decide together whether to talk.",
     metaDescription:
-      "ULMOX is where real moments meet real people. Share a moment, explore World Live, discover Global, and let genuine encounters grow into Connections.",
+      "Record one real moment, receive one from a real person somewhere else in the world. No swiping, no followers, free on iOS and Android.",
+    metaTitle:
+      "ULMOX — Exchange real video moments with strangers worldwide",
+    freeNote: "Free to download. No ads.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "ULMOX home screen showing today's moments from people around the world",
+      "02-world-live": "ULMOX World Live: a globe showing where moments were shared, with recently shared moments below",
+      "03-share-moment": "A moment someone received, with the option to share it to Global",
+      "04-video-reactions": "Video reactions from three people under a shared moment",
+      "05-connections": "ULMOX Connections screen with conversations and people you have met through moments",
+      "08-global-discovery": "ULMOX Global screen playing a moment someone shared with the community",
+    }),
     appStoreAria: "Download ULMOX on the App Store",
     playStoreAria: "Get ULMOX on Google Play",
 
@@ -174,12 +187,25 @@ const LANDING = Object.freeze({
 
   sv: Object.freeze({
     heroBadge: "Äkta ögonblick. Riktiga människor.",
-    lead: "Dela ett ögonblick.",
-    accent: "Upptäck en värld.",
+    lead:
+      "Utbyt äkta videoögonblick",
+    accent:
+      "med en främling i taget.",
     subtitle:
-      "Dela ett äkta ögonblick och få äkta ögonblick från människor som lever någon helt annanstans.",
+      "Ingen swipning. Inga följare. Spela in ett äkta ögonblick från din dag och få ett från en riktig människa någon annanstans i världen, och bestäm sedan tillsammans om ni vill prata.",
     metaDescription:
-      "ULMOX är där äkta ögonblick möter riktiga människor. Dela ett ögonblick, utforska World Live, upptäck Global och låt äkta möten växa till Connections.",
+      "Spela in ett äkta ögonblick och få ett från en riktig människa någon annanstans i världen. Ingen swipning, inga följare, gratis på iOS och Android.",
+    metaTitle:
+      "ULMOX — Äkta videoögonblick med främlingar världen över",
+    freeNote: "Gratis att ladda ner. Ingen reklam.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "ULMOX-startskärmen med dagens ögonblick från människor runt om i världen",
+      "02-world-live": "World Live i ULMOX: en jordglob som visar var ögonblick har delats, med nyligen delade ögonblick nedanför",
+      "03-share-moment": "Ett mottaget ögonblick med möjlighet att dela det till Global",
+      "04-video-reactions": "Videoreaktioner från tre personer under ett delat ögonblick",
+      "05-connections": "Connections i ULMOX med samtal och människor du har mött genom ögonblick",
+      "08-global-discovery": "Global i ULMOX spelar upp ett ögonblick som någon har delat med communityn",
+    }),
     appStoreAria: "Ladda ner ULMOX på App Store",
     playStoreAria: "Hämta ULMOX på Google Play",
 
@@ -294,12 +320,25 @@ const LANDING = Object.freeze({
 
   tr: Object.freeze({
     heroBadge: "Gerçek anlar. Gerçek insanlar.",
-    lead: "Bir an paylaş.",
-    accent: "Bir dünya keşfet.",
+    lead:
+      "Her seferinde tek bir yabancıyla",
+    accent:
+      "gerçek video anları paylaş.",
     subtitle:
-      "Gerçek bir an paylaş ve bambaşka bir yerde yaşayan insanlardan gerçek anlar al.",
+      "Kaydırma yok. Takipçi yok. Gününden gerçek bir an kaydet, dünyanın başka bir yerindeki gerçek bir insandan bir an al; sonra konuşup konuşmayacağınıza birlikte karar verin.",
     metaDescription:
-      "ULMOX, gerçek anların gerçek insanlarla buluştuğu yer. Bir an paylaş, World Live’ı keşfet, Global’i gör ve samimi karşılaşmaların Connections’a dönüşmesine izin ver.",
+      "Gerçek bir an kaydet, dünyanın başka bir yerindeki gerçek bir insandan bir an al. Kaydırma yok, takipçi yok, iOS ve Android'de ücretsiz.",
+    metaTitle:
+      "ULMOX — Dünyadaki yabancılarla gerçek video anları",
+    freeNote: "İndirmesi ücretsiz. Reklam yok.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Dünyanın dört bir yanındaki insanlardan bugünün anlarını gösteren ULMOX ana ekranı",
+      "02-world-live": "ULMOX World Live: anların paylaşıldığı yerleri gösteren bir dünya küresi ve altında son paylaşılan anlar",
+      "03-share-moment": "Gelen bir an ve onu Global'e paylaşma seçeneği",
+      "04-video-reactions": "Paylaşılan bir anın altında üç kişiden gelen video tepkileri",
+      "05-connections": "Sohbetleri ve anlar aracılığıyla tanıştığın kişileri gösteren ULMOX Connections ekranı",
+      "08-global-discovery": "Birinin toplulukla paylaştığı bir anı oynatan ULMOX Global ekranı",
+    }),
     appStoreAria: "ULMOX’u App Store’dan indir",
     playStoreAria: "ULMOX’u Google Play’den edin",
 
@@ -414,12 +453,25 @@ const LANDING = Object.freeze({
 
   de: Object.freeze({
     heroBadge: "Echte Momente. Echte Menschen.",
-    lead: "Teile einen Moment.",
-    accent: "Entdecke eine Welt.",
+    lead:
+      "Tausche echte Videomomente",
+    accent:
+      "mit jeweils einem fremden Menschen.",
     subtitle:
-      "Teile einen echten Moment und erhalte echte Momente von Menschen, die ganz woanders leben.",
+      "Kein Swipen. Keine Follower. Nimm einen echten Moment aus deinem Tag auf und erhalte einen von einem echten Menschen irgendwo anders auf der Welt. Dann entscheidet ihr gemeinsam, ob ihr miteinander sprecht.",
     metaDescription:
-      "Bei ULMOX treffen echte Momente auf echte Menschen. Teile einen Moment, erkunde World Live, entdecke Global und lass aus echten Begegnungen Connections wachsen.",
+      "Nimm einen echten Moment auf, erhalte einen von einem Menschen irgendwo auf der Welt. Kein Swipen, keine Follower, kostenlos für iOS und Android.",
+    metaTitle:
+      "ULMOX — Echte Videomomente mit Fremden weltweit",
+    freeNote: "Kostenlos herunterladen. Keine Werbung.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "ULMOX-Startbildschirm mit den heutigen Momenten von Menschen aus aller Welt",
+      "02-world-live": "World Live in ULMOX: ein Globus, der zeigt, wo Momente geteilt wurden, darunter kürzlich geteilte Momente",
+      "03-share-moment": "Ein empfangener Moment mit der Möglichkeit, ihn auf Global zu teilen",
+      "04-video-reactions": "Videoreaktionen von drei Personen unter einem geteilten Moment",
+      "05-connections": "Connections in ULMOX mit Unterhaltungen und Menschen, die du über Momente kennengelernt hast",
+      "08-global-discovery": "Global in ULMOX spielt einen Moment ab, den jemand mit der Community geteilt hat",
+    }),
     appStoreAria: "ULMOX im App Store laden",
     playStoreAria: "ULMOX bei Google Play holen",
 
@@ -534,12 +586,25 @@ const LANDING = Object.freeze({
 
   es: Object.freeze({
     heroBadge: "Momentos reales. Personas reales.",
-    lead: "Comparte un momento.",
-    accent: "Descubre un mundo.",
+    lead:
+      "Intercambia momentos reales en vídeo",
+    accent:
+      "con un desconocido cada vez.",
     subtitle:
-      "Comparte un momento real y recibe momentos reales de personas que viven en un lugar completamente distinto.",
+      "Sin deslizar. Sin seguidores. Graba un momento real de tu día y recibe uno de una persona real de otro lugar del mundo; después, decidid juntos si queréis hablar.",
     metaDescription:
-      "ULMOX es donde los momentos reales se encuentran con personas reales. Comparte un momento, explora World Live, descubre Global y deja que los encuentros auténticos se conviertan en Connections.",
+      "Graba un momento real y recibe uno de una persona real de otro lugar del mundo. Sin deslizar, sin seguidores, gratis en iOS y Android.",
+    metaTitle:
+      "ULMOX — Momentos reales en vídeo con desconocidos del mundo",
+    freeNote: "Descarga gratuita. Sin anuncios.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Pantalla de inicio de ULMOX con los momentos de hoy de personas de todo el mundo",
+      "02-world-live": "World Live de ULMOX: un globo que muestra dónde se han compartido momentos, con los momentos compartidos recientemente debajo",
+      "03-share-moment": "Un momento recibido con la opción de compartirlo en Global",
+      "04-video-reactions": "Reacciones en vídeo de tres personas bajo un momento compartido",
+      "05-connections": "Connections de ULMOX con conversaciones y personas que has conocido a través de momentos",
+      "08-global-discovery": "Global de ULMOX reproduciendo un momento que alguien ha compartido con la comunidad",
+    }),
     appStoreAria: "Descargar ULMOX en el App Store",
     playStoreAria: "Consigue ULMOX en Google Play",
 
@@ -654,12 +719,25 @@ const LANDING = Object.freeze({
 
   fr: Object.freeze({
     heroBadge: "De vrais moments. De vraies personnes.",
-    lead: "Partagez un moment.",
-    accent: "Découvrez un monde.",
+    lead:
+      "Échangez de vrais moments en vidéo",
+    accent:
+      "avec un inconnu à la fois.",
     subtitle:
-      "Partagez un vrai moment et recevez de vrais moments de personnes qui vivent tout ailleurs.",
+      "Pas de swipe. Pas d’abonnés. Filmez un vrai moment de votre journée et recevez-en un d’une vraie personne, ailleurs dans le monde, puis décidez ensemble si vous voulez vous parler.",
     metaDescription:
-      "ULMOX, c’est là où de vrais moments rencontrent de vraies personnes. Partagez un moment, explorez World Live, découvrez Global et laissez de vraies rencontres devenir des Connections.",
+      "Filmez un vrai moment et recevez-en un d’une vraie personne ailleurs dans le monde. Pas de swipe, pas d’abonnés, gratuit sur iOS et Android.",
+    metaTitle:
+      "ULMOX — Vrais moments vidéo avec des inconnus du monde",
+    freeNote: "Téléchargement gratuit. Sans publicité.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Écran d’accueil d’ULMOX avec les moments du jour de personnes du monde entier",
+      "02-world-live": "World Live dans ULMOX : un globe qui montre où des moments ont été partagés, avec les moments récents en dessous",
+      "03-share-moment": "Un moment reçu, avec la possibilité de le partager sur Global",
+      "04-video-reactions": "Réactions vidéo de trois personnes sous un moment partagé",
+      "05-connections": "Connections dans ULMOX, avec des conversations et des personnes rencontrées grâce aux moments",
+      "08-global-discovery": "Global dans ULMOX lit un moment qu’une personne a partagé avec la communauté",
+    }),
     appStoreAria: "Télécharger ULMOX dans l’App Store",
     playStoreAria: "Obtenir ULMOX sur Google Play",
 
@@ -774,12 +852,25 @@ const LANDING = Object.freeze({
 
   it: Object.freeze({
     heroBadge: "Momenti veri. Persone vere.",
-    lead: "Condividi un momento.",
-    accent: "Scopri un mondo.",
+    lead:
+      "Scambia momenti veri in video",
+    accent:
+      "con uno sconosciuto alla volta.",
     subtitle:
-      "Condividi un momento vero e ricevi momenti veri da persone che vivono da tutt’altra parte.",
+      "Niente swipe. Niente follower. Registra un momento vero della tua giornata e ricevine uno da una persona vera da un’altra parte del mondo, poi decidete insieme se parlarvi.",
     metaDescription:
-      "ULMOX è dove i momenti veri incontrano persone vere. Condividi un momento, esplora World Live, scopri Global e lascia che gli incontri autentici diventino Connections.",
+      "Registra un momento vero e ricevine uno da una persona vera da un’altra parte del mondo. Niente swipe, niente follower, gratis su iOS e Android.",
+    metaTitle:
+      "ULMOX — Momenti veri in video con sconosciuti nel mondo",
+    freeNote: "Download gratuito. Niente pubblicità.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Schermata iniziale di ULMOX con i momenti di oggi di persone di tutto il mondo",
+      "02-world-live": "World Live in ULMOX: un globo che mostra dove sono stati condivisi i momenti, con i momenti condivisi di recente sotto",
+      "03-share-moment": "Un momento ricevuto, con l’opzione di condividerlo su Global",
+      "04-video-reactions": "Reazioni video di tre persone sotto un momento condiviso",
+      "05-connections": "Connections in ULMOX con le conversazioni e le persone che hai conosciuto attraverso i momenti",
+      "08-global-discovery": "Global in ULMOX riproduce un momento che qualcuno ha condiviso con la community",
+    }),
     appStoreAria: "Scarica ULMOX su App Store",
     playStoreAria: "Scarica ULMOX su Google Play",
 
@@ -894,12 +985,25 @@ const LANDING = Object.freeze({
 
   pt: Object.freeze({
     heroBadge: "Momentos reais. Pessoas reais.",
-    lead: "Partilhe um momento.",
-    accent: "Descubra um mundo.",
+    lead:
+      "Troque momentos reais em vídeo",
+    accent:
+      "com um desconhecido de cada vez.",
     subtitle:
-      "Partilhe um momento real e receba momentos reais de pessoas que vivem num sítio completamente diferente.",
+      "Sem deslizar. Sem seguidores. Grave um momento real do seu dia e receba um de uma pessoa real noutro lugar do mundo; depois, decidam juntos se querem conversar.",
     metaDescription:
-      "O ULMOX é onde os momentos reais encontram pessoas reais. Partilhe um momento, explore o World Live, descubra o Global e deixe os encontros genuínos tornarem-se Connections.",
+      "Grave um momento real e receba um de uma pessoa real noutro lugar do mundo. Sem deslizar, sem seguidores, gratuito em iOS e Android.",
+    metaTitle:
+      "ULMOX — Momentos reais em vídeo com desconhecidos do mundo",
+    freeNote: "Gratuito para transferir. Sem anúncios.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Ecrã inicial do ULMOX com os momentos de hoje de pessoas de todo o mundo",
+      "02-world-live": "World Live no ULMOX: um globo que mostra onde foram partilhados momentos, com os momentos partilhados recentemente por baixo",
+      "03-share-moment": "Um momento recebido, com a opção de o partilhar no Global",
+      "04-video-reactions": "Reações em vídeo de três pessoas por baixo de um momento partilhado",
+      "05-connections": "Connections no ULMOX, com conversas e pessoas que conheceu através de momentos",
+      "08-global-discovery": "Global no ULMOX a reproduzir um momento que alguém partilhou com a comunidade",
+    }),
     appStoreAria: "Transferir o ULMOX na App Store",
     playStoreAria: "Obter o ULMOX no Google Play",
 
@@ -1014,12 +1118,25 @@ const LANDING = Object.freeze({
 
   nl: Object.freeze({
     heroBadge: "Echte momenten. Echte mensen.",
-    lead: "Deel een moment.",
-    accent: "Ontdek een wereld.",
+    lead:
+      "Wissel echte videomomenten uit",
+    accent:
+      "met één onbekende tegelijk.",
     subtitle:
-      "Deel één echt moment en ontvang echte momenten van mensen die ergens heel anders wonen.",
+      "Geen swipen. Geen volgers. Neem één echt moment uit je dag op en ontvang er een van een echt mens ergens anders op de wereld. Daarna beslissen jullie samen of jullie willen praten.",
     metaDescription:
-      "Bij ULMOX ontmoeten echte momenten echte mensen. Deel een moment, verken World Live, ontdek Global en laat echte ontmoetingen uitgroeien tot Connections.",
+      "Neem één echt moment op en ontvang er een van een echt mens ergens anders op de wereld. Geen swipen, geen volgers, gratis voor iOS en Android.",
+    metaTitle:
+      "ULMOX — Echte videomomenten met onbekenden wereldwijd",
+    freeNote: "Gratis te downloaden. Geen advertenties.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Het beginscherm van ULMOX met de momenten van vandaag van mensen over de hele wereld",
+      "02-world-live": "World Live in ULMOX: een wereldbol die laat zien waar momenten zijn gedeeld, met recent gedeelde momenten eronder",
+      "03-share-moment": "Een ontvangen moment met de optie om het op Global te delen",
+      "04-video-reactions": "Videoreacties van drie mensen onder een gedeeld moment",
+      "05-connections": "Connections in ULMOX met gesprekken en mensen die je via momenten hebt ontmoet",
+      "08-global-discovery": "Global in ULMOX speelt een moment af dat iemand met de community heeft gedeeld",
+    }),
     appStoreAria: "Download ULMOX in de App Store",
     playStoreAria: "Download ULMOX op Google Play",
 
@@ -1134,12 +1251,25 @@ const LANDING = Object.freeze({
 
   pl: Object.freeze({
     heroBadge: "Prawdziwe chwile. Prawdziwi ludzie.",
-    lead: "Podziel się chwilą.",
-    accent: "Odkryj świat.",
+    lead:
+      "Wymieniaj się prawdziwymi chwilami wideo",
+    accent:
+      "z jedną nieznajomą osobą naraz.",
     subtitle:
-      "Podziel się jedną prawdziwą chwilą i odbieraj prawdziwe chwile od ludzi żyjących zupełnie gdzie indziej.",
+      "Bez przesuwania. Bez obserwujących. Nagraj jedną prawdziwą chwilę ze swojego dnia i odbierz jedną od prawdziwej osoby z innego miejsca na świecie, a potem zdecydujcie razem, czy chcecie porozmawiać.",
     metaDescription:
-      "ULMOX to miejsce, w którym prawdziwe chwile spotykają prawdziwych ludzi. Podziel się chwilą, poznaj World Live, odkryj Global i pozwól, by szczere spotkania stały się Connections.",
+      "Nagraj prawdziwą chwilę i odbierz jedną od prawdziwej osoby z innego miejsca na świecie. Bez przesuwania, bez obserwujących, za darmo na iOS i Androida.",
+    metaTitle:
+      "ULMOX — Chwile wideo z nieznajomymi z całego świata",
+    freeNote: "Do pobrania za darmo. Bez reklam.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Ekran główny ULMOX z dzisiejszymi chwilami od ludzi z całego świata",
+      "02-world-live": "World Live w ULMOX: globus pokazujący, gdzie udostępniono chwile, a pod nim ostatnio udostępnione chwile",
+      "03-share-moment": "Otrzymana chwila z opcją udostępnienia jej w Global",
+      "04-video-reactions": "Reakcje wideo trzech osób pod udostępnioną chwilą",
+      "05-connections": "Connections w ULMOX z rozmowami i osobami poznanymi dzięki chwilom",
+      "08-global-discovery": "Global w ULMOX odtwarza chwilę, którą ktoś udostępnił społeczności",
+    }),
     appStoreAria: "Pobierz ULMOX z App Store",
     playStoreAria: "Pobierz ULMOX z Google Play",
 
@@ -1254,12 +1384,25 @@ const LANDING = Object.freeze({
 
   fi: Object.freeze({
     heroBadge: "Aitoja hetkiä. Oikeita ihmisiä.",
-    lead: "Jaa hetki.",
-    accent: "Löydä maailma.",
+    lead:
+      "Vaihda aitoja videohetkiä",
+    accent:
+      "yhden tuntemattoman kanssa kerrallaan.",
     subtitle:
-      "Jaa yksi aito hetki ja saa aitoja hetkiä ihmisiltä, jotka elävät aivan toisaalla.",
+      "Ei pyyhkäisyjä. Ei seuraajia. Tallenna yksi aito hetki päivästäsi ja saa yksi oikealta ihmiseltä jostain muualta maailmasta. Sitten päätätte yhdessä, haluatteko jutella.",
     metaDescription:
-      "ULMOX on paikka, jossa aidot hetket kohtaavat oikeita ihmisiä. Jaa hetki, tutki World Livea, löydä Global ja anna aitojen kohtaamisten kasvaa Connections-yhteyksiksi.",
+      "Tallenna yksi aito hetki ja saa yksi oikealta ihmiseltä jostain muualta maailmasta. Ei pyyhkäisyjä, ei seuraajia, ilmainen iOS:lle ja Androidille.",
+    metaTitle:
+      "ULMOX — Aitoja videohetkiä tuntemattomien kanssa",
+    freeNote: "Ilmainen ladata. Ei mainoksia.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "ULMOXin aloitusnäkymä, jossa on päivän hetkiä ihmisiltä ympäri maailmaa",
+      "02-world-live": "ULMOXin World Live: maapallo, joka näyttää, missä hetkiä on jaettu, ja sen alla äskettäin jaetut hetket",
+      "03-share-moment": "Vastaanotettu hetki ja mahdollisuus jakaa se Globalissa",
+      "04-video-reactions": "Kolmen ihmisen videoreaktiot jaetun hetken alla",
+      "05-connections": "ULMOXin Connections-näkymä, jossa on keskusteluja ja ihmisiä, jotka olet tavannut hetkien kautta",
+      "08-global-discovery": "ULMOXin Global toistaa hetken, jonka joku on jakanut yhteisölle",
+    }),
     appStoreAria: "Lataa ULMOX App Storesta",
     playStoreAria: "Hanki ULMOX Google Playsta",
 
@@ -1374,12 +1517,25 @@ const LANDING = Object.freeze({
 
   ru: Object.freeze({
     heroBadge: "Настоящие моменты. Настоящие люди.",
-    lead: "Поделитесь моментом.",
-    accent: "Откройте целый мир.",
+    lead:
+      "Обменивайтесь настоящими видеомоментами",
+    accent:
+      "с одним незнакомцем за раз.",
     subtitle:
-      "Поделитесь одним настоящим моментом и получайте настоящие моменты от людей, которые живут совсем в другом месте.",
+      "Без свайпов. Без подписчиков. Запишите один настоящий момент из своего дня и получите момент от реального человека из другой части мира, а потом вместе решите, хотите ли вы поговорить.",
     metaDescription:
-      "ULMOX — место, где настоящие моменты встречают настоящих людей. Поделитесь моментом, исследуйте World Live, откройте Global и позвольте искренним встречам вырасти в Connections.",
+      "Запишите настоящий момент и получите момент от реального человека из другой части мира. Без свайпов и подписчиков, бесплатно для iOS и Android.",
+    metaTitle:
+      "ULMOX — Настоящие видеомоменты с незнакомцами со всего мира",
+    freeNote: "Скачивание бесплатно. Без рекламы.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Главный экран ULMOX с сегодняшними моментами от людей со всего мира",
+      "02-world-live": "World Live в ULMOX: глобус, на котором видно, где делились моментами, а ниже — недавно опубликованные моменты",
+      "03-share-moment": "Полученный момент с возможностью поделиться им в Global",
+      "04-video-reactions": "Видеореакции трёх человек на опубликованный момент",
+      "05-connections": "Connections в ULMOX: переписки и люди, с которыми вы познакомились через моменты",
+      "08-global-discovery": "Global в ULMOX воспроизводит момент, которым кто-то поделился с сообществом",
+    }),
     appStoreAria: "Скачать ULMOX в App Store",
     playStoreAria: "Установить ULMOX в Google Play",
 
@@ -1494,12 +1650,25 @@ const LANDING = Object.freeze({
 
   ja: Object.freeze({
     heroBadge: "リアルな瞬間を、リアルな人と。",
-    lead: "瞬間を共有しよう。",
-    accent: "世界を見つけよう。",
+    lead:
+      "リアルな動画の瞬間を交換しよう。",
+    accent:
+      "知らない誰かと、一人ずつ。",
     subtitle:
-      "リアルな瞬間をひとつ共有すると、まったく別の場所で暮らす人たちのリアルな瞬間が届きます。",
+      "スワイプなし。フォロワーなし。あなたの一日からリアルな瞬間をひとつ撮って、世界のどこか別の場所にいる本物の誰かから瞬間をひとつ受け取ります。話すかどうかは、ふたりで決めましょう。",
     metaDescription:
-      "ULMOXは、リアルな瞬間とリアルな人が出会う場所です。瞬間を共有し、World Liveをめぐり、Globalを見つけ、本物の出会いをConnectionsへ育てましょう。",
+      "リアルな瞬間をひとつ撮って、世界のどこかにいる本物の誰かから瞬間をひとつ受け取ろう。スワイプなし、フォロワーなし。iOSとAndroidで無料。",
+    metaTitle:
+      "ULMOX — 世界中の知らない誰かとリアルな動画の瞬間を交換",
+    freeNote: "ダウンロード無料。広告なし。",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "世界中の人から届いた今日の瞬間が並ぶULMOXのホーム画面",
+      "02-world-live": "ULMOXのWorld Live。瞬間が共有された場所を示す地球儀と、最近共有された瞬間",
+      "03-share-moment": "受け取った瞬間と、それをGlobalに共有するオプション",
+      "04-video-reactions": "共有された瞬間に寄せられた3人のビデオリアクション",
+      "05-connections": "会話と、瞬間を通じて出会った人が並ぶULMOXのConnections画面",
+      "08-global-discovery": "誰かがコミュニティに共有した瞬間を再生しているULMOXのGlobal画面",
+    }),
     appStoreAria: "App StoreでULMOXをダウンロード",
     playStoreAria: "Google PlayでULMOXを入手",
 
@@ -1614,12 +1783,25 @@ const LANDING = Object.freeze({
 
   ko: Object.freeze({
     heroBadge: "진짜 순간, 진짜 사람.",
-    lead: "순간을 공유하세요.",
-    accent: "세계를 발견하세요.",
+    lead:
+      "진짜 영상 순간을 주고받으세요",
+    accent:
+      "낯선 사람과, 한 번에 한 명씩.",
     subtitle:
-      "진짜 순간 하나를 공유하면, 전혀 다른 곳에 사는 사람들의 진짜 순간이 도착합니다.",
+      "스와이프 없음. 팔로워 없음. 하루 중 진짜 순간 하나를 찍고, 세상 어딘가에 사는 진짜 사람에게서 순간 하나를 받으세요. 대화할지는 두 사람이 함께 정합니다.",
     metaDescription:
-      "ULMOX는 진짜 순간이 진짜 사람을 만나는 곳입니다. 순간을 공유하고, World Live를 둘러보고, Global을 발견하고, 진심 어린 만남이 Connections로 자라게 하세요.",
+      "진짜 순간 하나를 찍고, 세상 어딘가의 진짜 사람에게서 순간 하나를 받으세요. 스와이프 없음, 팔로워 없음, iOS와 Android에서 무료.",
+    metaTitle:
+      "ULMOX — 전 세계 낯선 사람과 진짜 영상 순간을 주고받기",
+    freeNote: "무료 다운로드. 광고 없음.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "전 세계 사람들의 오늘의 순간이 보이는 ULMOX 홈 화면",
+      "02-world-live": "ULMOX World Live: 순간이 공유된 곳을 보여 주는 지구본과 그 아래 최근 공유된 순간",
+      "03-share-moment": "받은 순간과 이를 Global에 공유하는 옵션",
+      "04-video-reactions": "공유된 순간에 달린 세 사람의 영상 반응",
+      "05-connections": "대화와 순간을 통해 만난 사람들이 보이는 ULMOX Connections 화면",
+      "08-global-discovery": "누군가 커뮤니티에 공유한 순간을 재생하는 ULMOX Global 화면",
+    }),
     appStoreAria: "App Store에서 ULMOX 다운로드",
     playStoreAria: "Google Play에서 ULMOX 받기",
 
@@ -1734,12 +1916,25 @@ const LANDING = Object.freeze({
 
   zh: Object.freeze({
     heroBadge: "真实瞬间，真实的人。",
-    lead: "分享一个瞬间。",
-    accent: "发现一个世界。",
+    lead:
+      "交换真实的视频瞬间，",
+    accent:
+      "每次与一位陌生人。",
     subtitle:
-      "分享一个真实瞬间，就能收到来自世界另一端的人的真实瞬间。",
+      "不用滑动，没有粉丝。录下你一天中的一个真实瞬间，并收到来自世界另一端真实的人的一个瞬间，然后你们一起决定是否聊天。",
     metaDescription:
-      "ULMOX 是真实瞬间遇见真实的人的地方。分享瞬间，探索 World Live，发现 Global，让真诚的相遇长成 Connections。",
+      "录下一个真实瞬间，收到来自世界另一端真实的人的一个瞬间。不用滑动，没有粉丝，iOS 和 Android 免费下载。",
+    metaTitle:
+      "ULMOX — 与世界各地的陌生人交换真实视频瞬间",
+    freeNote: "免费下载，无广告。",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "ULMOX 主屏幕，展示来自世界各地的人今天分享的瞬间",
+      "02-world-live": "ULMOX 的 World Live：地球仪标出瞬间分享的地点，下方是最近分享的瞬间",
+      "03-share-moment": "收到的一个瞬间，以及将其分享到 Global 的选项",
+      "04-video-reactions": "三个人对一个已分享瞬间的视频回应",
+      "05-connections": "ULMOX 的 Connections 屏幕，显示对话和通过瞬间认识的人",
+      "08-global-discovery": "ULMOX 的 Global 正在播放某人与社区分享的瞬间",
+    }),
     appStoreAria: "在 App Store 下载 ULMOX",
     playStoreAria: "在 Google Play 获取 ULMOX",
 
@@ -1854,12 +2049,25 @@ const LANDING = Object.freeze({
 
   ar: Object.freeze({
     heroBadge: "لحظات حقيقية. أشخاص حقيقيون.",
-    lead: "شارك لحظة.",
-    accent: "اكتشف عالمًا.",
+    lead:
+      "تبادل لحظات فيديو حقيقية",
+    accent:
+      "مع شخص غريب واحد في كل مرة.",
     subtitle:
-      "شارك لحظة حقيقية واحدة، وستصلك لحظات حقيقية من أشخاص يعيشون في مكان آخر تمامًا.",
+      "بلا تمرير. بلا متابعين. سجّل لحظة حقيقية واحدة من يومك، واستقبل لحظة من شخص حقيقي في مكان آخر من العالم، ثم قرّرا معًا إن كنتما تريدان التحدث.",
     metaDescription:
-      "ULMOX هو المكان الذي تلتقي فيه اللحظات الحقيقية بأشخاص حقيقيين. شارك لحظة، واستكشف World Live، واكتشف Global، ودع اللقاءات الصادقة تنمو لتصبح Connections.",
+      "سجّل لحظة حقيقية واستقبل لحظة من شخص حقيقي في مكان آخر من العالم. بلا تمرير ولا متابعين، ومجانًا على iOS وAndroid.",
+    metaTitle:
+      "ULMOX — تبادل لحظات فيديو حقيقية مع غرباء حول العالم",
+    freeNote: "التنزيل مجاني. بلا إعلانات.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "الشاشة الرئيسية في ULMOX تعرض لحظات اليوم من أشخاص حول العالم",
+      "02-world-live": "World Live في ULMOX: كرة أرضية تُظهر أماكن مشاركة اللحظات، وتحتها اللحظات التي شوركت مؤخرًا",
+      "03-share-moment": "لحظة مستلمة مع خيار مشاركتها على Global",
+      "04-video-reactions": "ردود فعل بالفيديو من ثلاثة أشخاص على لحظة مشتركة",
+      "05-connections": "شاشة Connections في ULMOX تعرض المحادثات والأشخاص الذين التقيتهم عبر اللحظات",
+      "08-global-discovery": "Global في ULMOX يعرض لحظة شاركها شخص ما مع المجتمع",
+    }),
     appStoreAria: "نزّل ULMOX من App Store",
     playStoreAria: "احصل على ULMOX من Google Play",
 
@@ -1974,12 +2182,25 @@ const LANDING = Object.freeze({
 
   hi: Object.freeze({
     heroBadge: "असली पल। असली लोग।",
-    lead: "एक पल साझा करें।",
-    accent: "एक दुनिया खोजें।",
+    lead:
+      "असली वीडियो पल साझा करें",
+    accent:
+      "एक बार में एक अनजान व्यक्ति के साथ।",
     subtitle:
-      "एक असली पल साझा करें और बिलकुल दूसरी जगह रहने वाले लोगों से असली पल पाएँ।",
+      "न स्वाइप, न फ़ॉलोअर्स। अपने दिन का एक असली पल रिकॉर्ड करें और दुनिया में कहीं और रहने वाले एक असली इंसान से एक पल पाएँ, फिर साथ मिलकर तय करें कि बात करनी है या नहीं।",
     metaDescription:
-      "ULMOX वह जगह है जहाँ असली पल असली लोगों से मिलते हैं। एक पल साझा करें, World Live देखें, Global खोजें, और सच्ची मुलाकातों को Connections में बदलने दें।",
+      "एक असली पल रिकॉर्ड करें और दुनिया में कहीं और रहने वाले असली इंसान से एक पल पाएँ। न स्वाइप, न फ़ॉलोअर्स, iOS और Android पर मुफ़्त।",
+    metaTitle:
+      "ULMOX — दुनिया भर के अनजान लोगों के साथ असली वीडियो पल",
+    freeNote: "डाउनलोड मुफ़्त है। कोई विज्ञापन नहीं।",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "ULMOX की होम स्क्रीन, जिसमें दुनिया भर के लोगों के आज के पल हैं",
+      "02-world-live": "ULMOX का World Live: एक ग्लोब जो दिखाता है कि पल कहाँ साझा किए गए, और नीचे हाल ही में साझा किए गए पल",
+      "03-share-moment": "मिला हुआ एक पल, जिसे Global पर साझा करने का विकल्प है",
+      "04-video-reactions": "साझा किए गए एक पल पर तीन लोगों की वीडियो प्रतिक्रियाएँ",
+      "05-connections": "ULMOX की Connections स्क्रीन, जिसमें बातचीत और पलों के ज़रिए मिले लोग हैं",
+      "08-global-discovery": "ULMOX का Global, जिसमें किसी का समुदाय के साथ साझा किया गया पल चल रहा है",
+    }),
     appStoreAria: "App Store से ULMOX डाउनलोड करें",
     playStoreAria: "Google Play से ULMOX पाएँ",
 
@@ -2094,12 +2315,25 @@ const LANDING = Object.freeze({
 
   th: Object.freeze({
     heroBadge: "ช่วงเวลาจริง ผู้คนจริง",
-    lead: "แชร์สักช่วงเวลา",
-    accent: "ค้นพบทั้งโลก",
+    lead:
+      "แลกเปลี่ยนช่วงเวลาจริงผ่านวิดีโอ",
+    accent:
+      "กับคนแปลกหน้าทีละคน",
     subtitle:
-      "แชร์ช่วงเวลาจริงหนึ่งช่วง แล้วรับช่วงเวลาจริงจากผู้คนที่ใช้ชีวิตอยู่คนละมุมโลก",
+      "ไม่ต้องปัด ไม่มีผู้ติดตาม บันทึกช่วงเวลาจริงหนึ่งช่วงจากวันของคุณ แล้วรับช่วงเวลาหนึ่งช่วงจากคนจริง ๆ ที่อยู่อีกมุมหนึ่งของโลก จากนั้นตัดสินใจร่วมกันว่าจะคุยกันหรือไม่",
     metaDescription:
-      "ULMOX คือที่ที่ช่วงเวลาจริงได้พบกับผู้คนจริง แชร์ช่วงเวลา สำรวจ World Live ค้นพบ Global และปล่อยให้การพบกันจริง ๆ เติบโตเป็น Connections",
+      "บันทึกช่วงเวลาจริงหนึ่งช่วง แล้วรับช่วงเวลาจากคนจริง ๆ อีกมุมหนึ่งของโลก ไม่ต้องปัด ไม่มีผู้ติดตาม ใช้ฟรีบน iOS และ Android",
+    metaTitle:
+      "ULMOX — แลกช่วงเวลาจริงผ่านวิดีโอกับคนแปลกหน้าทั่วโลก",
+    freeNote: "ดาวน์โหลดฟรี ไม่มีโฆษณา",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "หน้าจอหลักของ ULMOX แสดงช่วงเวลาของวันนี้จากผู้คนทั่วโลก",
+      "02-world-live": "World Live ใน ULMOX: ลูกโลกที่แสดงว่ามีการแชร์ช่วงเวลาจากที่ใด และด้านล่างคือช่วงเวลาที่เพิ่งแชร์",
+      "03-share-moment": "ช่วงเวลาที่ได้รับ พร้อมตัวเลือกแชร์ไปยัง Global",
+      "04-video-reactions": "รีแอ็กชันวิดีโอจากสามคนใต้ช่วงเวลาที่แชร์",
+      "05-connections": "หน้าจอ Connections ใน ULMOX แสดงบทสนทนาและผู้คนที่คุณได้พบผ่านช่วงเวลา",
+      "08-global-discovery": "Global ใน ULMOX กำลังเล่นช่วงเวลาที่มีคนแชร์กับชุมชน",
+    }),
     appStoreAria: "ดาวน์โหลด ULMOX บน App Store",
     playStoreAria: "รับ ULMOX บน Google Play",
 
@@ -2214,12 +2448,25 @@ const LANDING = Object.freeze({
 
   vi: Object.freeze({
     heroBadge: "Khoảnh khắc thật. Con người thật.",
-    lead: "Chia sẻ một khoảnh khắc.",
-    accent: "Khám phá cả thế giới.",
+    lead:
+      "Trao đổi khoảnh khắc video thật",
+    accent:
+      "với từng người lạ một.",
     subtitle:
-      "Chia sẻ một khoảnh khắc thật và nhận lại những khoảnh khắc thật từ những người đang sống ở một nơi hoàn toàn khác.",
+      "Không vuốt. Không người theo dõi. Quay một khoảnh khắc thật trong ngày của bạn và nhận một khoảnh khắc từ một người thật ở nơi khác trên thế giới, rồi cùng nhau quyết định có muốn trò chuyện hay không.",
     metaDescription:
-      "ULMOX là nơi những khoảnh khắc thật gặp những con người thật. Chia sẻ một khoảnh khắc, khám phá World Live, tìm thấy Global và để những cuộc gặp chân thật lớn lên thành Connections.",
+      "Quay một khoảnh khắc thật và nhận một khoảnh khắc từ người thật ở nơi khác trên thế giới. Không vuốt, không người theo dõi, miễn phí trên iOS và Android.",
+    metaTitle:
+      "ULMOX — Khoảnh khắc video thật với người lạ khắp thế giới",
+    freeNote: "Tải xuống miễn phí. Không quảng cáo.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Màn hình chính của ULMOX với những khoảnh khắc hôm nay từ mọi người khắp thế giới",
+      "02-world-live": "World Live trong ULMOX: quả địa cầu cho thấy nơi các khoảnh khắc được chia sẻ, bên dưới là các khoảnh khắc mới chia sẻ",
+      "03-share-moment": "Một khoảnh khắc nhận được, kèm tùy chọn chia sẻ lên Global",
+      "04-video-reactions": "Phản hồi video của ba người dưới một khoảnh khắc được chia sẻ",
+      "05-connections": "Màn hình Connections trong ULMOX với các cuộc trò chuyện và những người bạn đã gặp qua khoảnh khắc",
+      "08-global-discovery": "Global trong ULMOX đang phát một khoảnh khắc ai đó đã chia sẻ với cộng đồng",
+    }),
     appStoreAria: "Tải ULMOX trên App Store",
     playStoreAria: "Nhận ULMOX trên Google Play",
 
@@ -2334,12 +2581,25 @@ const LANDING = Object.freeze({
 
   el: Object.freeze({
     heroBadge: "Αληθινές στιγμές. Αληθινοί άνθρωποι.",
-    lead: "Μοιράσου μια στιγμή.",
-    accent: "Ανακάλυψε έναν κόσμο.",
+    lead:
+      "Αντάλλαξε αληθινές στιγμές σε βίντεο",
+    accent:
+      "με έναν άγνωστο τη φορά.",
     subtitle:
-      "Μοιράσου μια αληθινή στιγμή και λάβε αληθινές στιγμές από ανθρώπους που ζουν κάπου εντελώς αλλού.",
+      "Χωρίς swipe. Χωρίς ακόλουθους. Κατέγραψε μια αληθινή στιγμή από τη μέρα σου και λάβε μία από έναν αληθινό άνθρωπο κάπου αλλού στον κόσμο, και μετά αποφασίστε μαζί αν θέλετε να μιλήσετε.",
     metaDescription:
-      "Το ULMOX είναι εκεί όπου οι αληθινές στιγμές συναντούν αληθινούς ανθρώπους. Μοιράσου μια στιγμή, εξερεύνησε το World Live, ανακάλυψε το Global και άφησε τις γνήσιες συναντήσεις να εξελιχθούν σε Connections.",
+      "Κατέγραψε μια αληθινή στιγμή και λάβε μία από έναν αληθινό άνθρωπο κάπου αλλού στον κόσμο. Χωρίς swipe, χωρίς ακόλουθους, δωρεάν σε iOS και Android.",
+    metaTitle:
+      "ULMOX — Αληθινές στιγμές σε βίντεο με αγνώστους",
+    freeNote: "Δωρεάν λήψη. Χωρίς διαφημίσεις.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Η αρχική οθόνη του ULMOX με τις σημερινές στιγμές ανθρώπων από όλο τον κόσμο",
+      "02-world-live": "Το World Live στο ULMOX: μια υδρόγειος που δείχνει πού μοιράστηκαν στιγμές, με τις πρόσφατες στιγμές από κάτω",
+      "03-share-moment": "Μια στιγμή που λήφθηκε, με την επιλογή να μοιραστεί στο Global",
+      "04-video-reactions": "Αντιδράσεις σε βίντεο από τρία άτομα κάτω από μια κοινοποιημένη στιγμή",
+      "05-connections": "Η οθόνη Connections στο ULMOX με συνομιλίες και ανθρώπους που γνώρισες μέσα από στιγμές",
+      "08-global-discovery": "Το Global στο ULMOX παίζει μια στιγμή που κάποιος μοιράστηκε με την κοινότητα",
+    }),
     appStoreAria: "Λήψη του ULMOX από το App Store",
     playStoreAria: "Λήψη του ULMOX από το Google Play",
 
@@ -2454,12 +2714,25 @@ const LANDING = Object.freeze({
 
   id: Object.freeze({
     heroBadge: "Momen nyata. Orang-orang nyata.",
-    lead: "Bagikan sebuah momen.",
-    accent: "Temukan sebuah dunia.",
+    lead:
+      "Bertukar momen video nyata",
+    accent:
+      "dengan satu orang asing setiap kali.",
     subtitle:
-      "Bagikan satu momen nyata dan terima momen-momen nyata dari orang-orang yang tinggal di tempat yang sama sekali berbeda.",
+      "Tanpa geser. Tanpa pengikut. Rekam satu momen nyata dari hari Anda dan terima satu momen dari orang sungguhan di tempat lain di dunia, lalu putuskan bersama apakah ingin mengobrol.",
     metaDescription:
-      "ULMOX adalah tempat momen nyata bertemu orang-orang nyata. Bagikan momen, jelajahi World Live, temukan Global, dan biarkan pertemuan yang tulus tumbuh menjadi Connections.",
+      "Rekam satu momen nyata dan terima satu dari orang sungguhan di tempat lain di dunia. Tanpa geser, tanpa pengikut, gratis di iOS dan Android.",
+    metaTitle:
+      "ULMOX — Bertukar momen video nyata dengan orang asing di dunia",
+    freeNote: "Gratis diunduh. Tanpa iklan.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Layar beranda ULMOX dengan momen hari ini dari orang-orang di seluruh dunia",
+      "02-world-live": "World Live di ULMOX: bola dunia yang menunjukkan tempat momen dibagikan, dengan momen terbaru di bawahnya",
+      "03-share-moment": "Momen yang diterima, dengan opsi untuk membagikannya ke Global",
+      "04-video-reactions": "Reaksi video dari tiga orang di bawah sebuah momen yang dibagikan",
+      "05-connections": "Layar Connections di ULMOX dengan percakapan dan orang-orang yang Anda temui lewat momen",
+      "08-global-discovery": "Global di ULMOX memutar momen yang dibagikan seseorang kepada komunitas",
+    }),
     appStoreAria: "Unduh ULMOX di App Store",
     playStoreAria: "Dapatkan ULMOX di Google Play",
 
@@ -2574,12 +2847,25 @@ const LANDING = Object.freeze({
 
   ms: Object.freeze({
     heroBadge: "Momen sebenar. Orang sebenar.",
-    lead: "Kongsi satu momen.",
-    accent: "Temui sebuah dunia.",
+    lead:
+      "Bertukar momen video sebenar",
+    accent:
+      "dengan seorang asing pada satu masa.",
     subtitle:
-      "Kongsi satu momen sebenar dan terima momen sebenar daripada orang yang tinggal di tempat yang sama sekali berbeza.",
+      "Tiada leret. Tiada pengikut. Rakam satu momen sebenar daripada hari anda dan terima satu daripada orang sebenar di tempat lain di dunia, kemudian putuskan bersama sama ada mahu berbual.",
     metaDescription:
-      "ULMOX ialah tempat momen sebenar bertemu orang sebenar. Kongsi satu momen, terokai World Live, temui Global dan biarkan pertemuan yang tulen berkembang menjadi Connections.",
+      "Rakam satu momen sebenar dan terima satu daripada orang sebenar di tempat lain di dunia. Tiada leret, tiada pengikut, percuma di iOS dan Android.",
+    metaTitle:
+      "ULMOX — Bertukar momen video sebenar dengan orang asing sedunia",
+    freeNote: "Percuma untuk dimuat turun. Tiada iklan.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Skrin utama ULMOX dengan momen hari ini daripada orang di seluruh dunia",
+      "02-world-live": "World Live dalam ULMOX: glob yang menunjukkan tempat momen dikongsi, dengan momen terbaharu di bawahnya",
+      "03-share-moment": "Momen yang diterima, dengan pilihan untuk mengongsinya ke Global",
+      "04-video-reactions": "Reaksi video daripada tiga orang di bawah momen yang dikongsi",
+      "05-connections": "Skrin Connections dalam ULMOX dengan perbualan dan orang yang anda temui melalui momen",
+      "08-global-discovery": "Global dalam ULMOX memainkan momen yang dikongsi seseorang dengan komuniti",
+    }),
     appStoreAria: "Muat turun ULMOX di App Store",
     playStoreAria: "Dapatkan ULMOX di Google Play",
 
@@ -2694,12 +2980,25 @@ const LANDING = Object.freeze({
 
   sr: Object.freeze({
     heroBadge: "Стварни тренуци. Стварни људи.",
-    lead: "Поделите тренутак.",
-    accent: "Откријте свет.",
+    lead:
+      "Размењујте стварне видео-тренутке",
+    accent:
+      "са по једним непознатим човеком.",
     subtitle:
-      "Поделите један стваран тренутак и примајте стварне тренутке од људи који живе негде сасвим другде.",
+      "Без превлачења. Без пратилаца. Снимите један стваран тренутак из свог дана и примите један од стварне особе негде другде у свету, а онда заједно одлучите да ли желите да разговарате.",
     metaDescription:
-      "ULMOX је место где се стварни тренуци сусрећу са стварним људима. Поделите тренутак, истражите World Live, откријте Global и пустите да искрени сусрети прерасту у Connections.",
+      "Снимите стваран тренутак и примите један од стварне особе негде другде у свету. Без превлачења, без пратилаца, бесплатно за iOS и Android.",
+    metaTitle:
+      "ULMOX — Стварни видео-тренуци са непознатима широм света",
+    freeNote: "Бесплатно преузимање. Без реклама.",
+    screenAlts: Object.freeze({
+      "01-daily-moments": "Почетни екран ULMOX-а са данашњим тренуцима људи из целог света",
+      "02-world-live": "World Live у ULMOX-у: глобус који показује где су тренуци подељени, а испод недавно подељени тренуци",
+      "03-share-moment": "Примљени тренутак са опцијом да се подели на Global",
+      "04-video-reactions": "Видео-реакције три особе испод подељеног тренутка",
+      "05-connections": "Connections у ULMOX-у са разговорима и људима које сте упознали кроз тренутке",
+      "08-global-discovery": "Global у ULMOX-у пушта тренутак који је неко поделио са заједницом",
+    }),
     appStoreAria: "Преузмите ULMOX са App Store-а",
     playStoreAria: "Набавите ULMOX на Google Play-у",
 

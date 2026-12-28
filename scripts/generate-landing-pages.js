@@ -627,6 +627,8 @@ const STYLE = `
     }
 
     .cta .lede { margin-inline: auto; margin-top: 16px; }
+    .free-note { margin-top: 14px; font-size: 15px; color: #b9b2a6; }
+    .cta .free-note { margin-top: 12px; }
     .cta .store-badges { justify-content: center; margin-top: 32px; }
 
     /* -------------------------------------------------------------- motion */
@@ -790,13 +792,14 @@ function screen(locale, id) {
 }
 
 /**
- * One phone. The screens are illustrations of the copy next to them — the
- * heading already says what the phone shows — so they carry an empty alt
- * and stay out of the screen-reader's way.
+ * One phone. Each screen carries a short description of what it actually
+ * shows, in the page's own language (`content.screenAlts`), so search
+ * engines, assistants and screen readers get the product, not a blank.
  */
-function phone(locale, id, cls, { eager = false } = {}) {
+function phone(locale, id, cls, { eager = false, content = null } = {}) {
   const loading = eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
-  return `<img class="phone${cls ? ` ${cls}` : ""}" src="${screen(locale, id)}" alt="" width="440" height="929" ${loading} decoding="async">`;
+  const alt = attributeSafe((content && content.screenAlts && content.screenAlts[id]) || "");
+  return `<img class="phone${cls ? ` ${cls}` : ""}" src="${screen(locale, id)}" alt="${alt}" width="440" height="929" ${loading} decoding="async">`;
 }
 
 /**
@@ -804,20 +807,20 @@ function phone(locale, id, cls, { eager = false } = {}) {
  * reactions tilted behind it. All three are genuine ULMOX screens from the
  * App Store artwork, in the page's own language.
  */
-function heroArt(locale) {
-  return `        <div class="hero-art" aria-hidden="true">
-          <span class="hero-halo"></span>
-          <span class="hero-ring"></span>
-          ${phone(locale, "04-video-reactions", "phone-back phone-left")}
-          ${phone(locale, "03-share-moment", "phone-back phone-right")}
-          ${phone(locale, "01-daily-moments", "phone-front", { eager: true })}
+function heroArt(locale, content) {
+  return `        <div class="hero-art">
+          <span class="hero-halo" aria-hidden="true"></span>
+          <span class="hero-ring" aria-hidden="true"></span>
+          ${phone(locale, "04-video-reactions", "phone-back phone-left", { content })}
+          ${phone(locale, "03-share-moment", "phone-back phone-right", { content })}
+          ${phone(locale, "01-daily-moments", "phone-front", { eager: true, content })}
         </div>`;
 }
 
 /** A single screen on a soft pool of the section's accent colour. */
-function showcase(locale, id, tone) {
-  return `          <figure class="showcase showcase-${tone}" aria-hidden="true">
-            ${phone(locale, id, "")}
+function showcase(locale, id, tone, content) {
+  return `          <figure class="showcase showcase-${tone}">
+            ${phone(locale, id, "", { content })}
           </figure>`;
 }
 
@@ -1087,6 +1090,7 @@ const ROOT_SCRIPT = `  <script>
 
 /** "ULMOX — <the page's own headline>", so every tab and result is identifiable. */
 function landingTitle(key, content) {
+  if (content.metaTitle) return content.metaTitle.replace(/\s+/g, " ").trim();
   const join = UNSPACED.has(key) ? "" : " ";
   return `ULMOX — ${content.lead}${join}${content.accent}`.replace(/\s+/g, " ").trim();
 }
@@ -1257,10 +1261,11 @@ ${storeBadges(content, {
   id: isRoot,
   location: "homepage_hero_store_badges",
 })}
+          <p class="free-note">${content.freeNote}</p>
 ${isRoot ? BROWSER_HELP : ""}          </div>
         </div>
 
-${heroArt(locale)}
+${heroArt(locale, content)}
       </section>
 
       <section class="section reveal" aria-labelledby="how-heading">
@@ -1282,7 +1287,7 @@ ${cards(content.howSteps)}
             <p>${content.worldBody2}</p>
           </div>
           <div class="split-art">
-${showcase(locale, "02-world-live", "sage")}
+${showcase(locale, "02-world-live", "sage", content)}
           </div>
         </div>
       </section>
@@ -1295,7 +1300,7 @@ ${showcase(locale, "02-world-live", "sage")}
             <p class="lede">${content.connectionsBody}</p>
           </div>
           <div class="split-art">
-${showcase(locale, "05-connections", "rose")}
+${showcase(locale, "05-connections", "rose", content)}
           </div>
         </div>
 
@@ -1315,7 +1320,7 @@ ${cards(content.connectionsSteps)}
             <p>${content.globalBody2}</p>
           </div>
           <div class="split-art">
-${showcase(locale, "08-global-discovery", "gold")}
+${showcase(locale, "08-global-discovery", "gold", content)}
           </div>
         </div>
       </section>
@@ -1345,6 +1350,7 @@ ${cards(content.safetyControls)}
       <section class="section cta reveal" aria-labelledby="cta-heading">
         <h2 id="cta-heading">${content.ctaHeading}</h2>
         <p class="lede">${content.ctaBody}</p>
+        <p class="free-note">${content.freeNote}</p>
 ${storeBadges(content, { appStoreUrl })}
       </section>
 
